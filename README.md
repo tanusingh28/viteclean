@@ -3,8 +3,9 @@
 A simple shell script that automates the initial cleanup of any Vite + React project. Instead of manually deleting boilerplate files every time you start a new project, just run one command and it's done!
 
 ## The Problem
+
 Every time you create a new Vite project, it comes with a lot of boilerplate you don't need:
-- React and Vite logos
+- React and Vite logos and images
 - Default `App.css` with unwanted styles
 - Cluttered `App.tsx` 
 - `index.css` with default styles
@@ -12,9 +13,13 @@ Every time you create a new Vite project, it comes with a lot of boilerplate you
 Deleting and cleaning all of this manually every single time is repetitive and boring.
 
 ## What viteclean does
+
 - Deletes `src/App.css`
 - Deletes `src/assets/react.svg`
-- Deletes `public/vite.svg`
+- Deletes `src/assets/hero.png`
+- Deletes `src/assets/vite.svg`
+- Deletes `public/icons.svg`
+- Deletes `public/favicon.svg`
 - Rewrites `App.tsx` with a clean empty starter template
 - Rewrites `index.css` with a basic CSS reset
 
